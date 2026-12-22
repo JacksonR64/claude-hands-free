@@ -1,5 +1,7 @@
 # Claude Hands Free
 
+> **Archived, December 2026.** Claude Code now has [voice conversations](https://claude.com/changelog/voice-conversations-in-claude-code) built in, so this project is no longer developed. See the [write-up and pictures](docs/portfolio/README.md).
+
 A personal macOS voice controller for existing Claude Code sessions. A menu-bar icon opens a panel showing which conversation receives your speech and which others are working or waiting for an answer.
 
 Built from the **read-aloud** mod, retaining its MIT license and attribution. **0.7.0 is an early macOS source prototype**, with no hosted service or separate model account. Local reliability is still being tuned; a general-purpose installer and public signed binaries are future work. This is an independent project, not an official Anthropic product.

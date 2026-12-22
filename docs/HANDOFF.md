@@ -1,5 +1,7 @@
 # Development handoff
 
+**Archived 22 December 2026:** superseded by Claude Code's own voice conversations. See [the write-up](portfolio/README.md). The rest of this file describes the project as it stood on 28 November.
+
 Updated 27 November 2026. Current source version: **0.7.0** plus unreleased work, early macOS prototype. Start here when continuing in Claude Code or Codex. This file is tracked; no assistant's private memory is needed to understand the project.
 
 ## Product and scope

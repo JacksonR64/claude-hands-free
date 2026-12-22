@@ -1,5 +1,7 @@
 # Development priorities
 
+**Archived 22 December 2026.** Nothing below is planned. Open items are kept as a record; the summary is in [the write-up](docs/portfolio/README.md).
+
 Updated 27 October 2026. Ship local reliability before general distribution. See [handoff](docs/HANDOFF.md) for context and [testing](docs/TESTING.md) for acceptance steps.
 
 ## Next: project threads trial (added 27 November 2026)
