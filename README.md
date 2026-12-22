@@ -1,14 +1,14 @@
 # Claude Hands Free
 
-> **Archived, December 2026.** Anthropic now ships [voice calls in Claude Code](https://code.claude.com/docs/en/desktop), which covers the job this project was built to do, so development has stopped. The code stays here as a record and is no longer maintained.
+> **Archived, December 2026.** Anthropic now ships [voice conversations in Claude Code](https://claude.com/changelog/voice-conversations-in-claude-code), which covers the main job this project was built to do, so development has stopped. Permission prompts are still answered on screen there. The code stays here as a record and is no longer maintained.
 
-![Three states of the demo panel: a question, an approval request, and finished work](docs/images/overview.png)
+![Three views of the panel: answering a question, the send countdown, and the waiting list](docs/portfolio/shots/0-overview.png)
 
 ## Why it existed
 
 With several Claude Code sessions and project threads working at once, I wanted to step away from the keyboard: hear a reply, answer a question, approve or deny an action, and say “next session” to carry on elsewhere. Claude had no way to do this at the time, so I built a macOS stopgap in October and November 2026 while waiting for one.
 
-It reached an early working prototype: a menu-bar panel, on-device speech recognition, spoken replies, a numbered “waiting on you” list, and an offline demo that runs without calling Claude. Reliability with a live microphone was still being tuned when the official feature arrived. The screenshots are from the offline demo, with simulated sessions.
+It reached an early working prototype: a menu-bar panel, on-device speech recognition, spoken replies, a numbered “waiting on you” list, and an offline demo that runs without calling Claude. Reliability with a live microphone was still being tuned when the official feature arrived. The [write-up](docs/portfolio/README.md) has more pictures and lists what was left unfinished.
 
 ## The prototype
 
